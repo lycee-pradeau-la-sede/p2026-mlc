@@ -3,8 +3,8 @@ body {
   max-width: 60rem;
   margin: 0 auto;
   padding: 1rem;
-  background: #1c1b22;
-  color: #f2f0e6;
+  background-color: black;
+  color: #00ff00;
 }
 
 main {
@@ -32,6 +32,9 @@ button {
   padding: 0.6rem 1rem;
   text-align: left;
   cursor: pointer;
+  background-color: black;
+  color: #00ff00;
+  border: 1px solid #00ff00;
 }
 
 button:hover,
